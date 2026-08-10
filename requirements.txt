@@ -1,0 +1,26 @@
+# Pinned in the notebook itself (cell 2):
+torch==2.6.0
+torchvision==0.21.0
+# Installed via: --index-url https://download.pytorch.org/whl/cu124
+
+# Confirmed via `pip freeze` in the actual Colab session used to produce
+# the reported results:
+monai==1.6.0
+numpy==2.4.4
+pandas==2.2.2
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+nibabel==5.4.2
+transformers==5.13.1
+sentence-transformers==5.6.0
+
+# Present in the same environment; not directly imported by name in the
+# notebook's own code but part of the exact session, included for completeness:
+matplotlib-inline==0.2.2
+matplotlib-venn==1.1.2
+geopandas==1.1.4
+pandas-datareader==0.11.1
+pandas-gbq==0.30.0
+pandas-stubs==2.2.2.240909
+sklearn-pandas==2.2.0
