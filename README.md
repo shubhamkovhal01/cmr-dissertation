@@ -1,5 +1,4 @@
-# cmr-dissertation
-Code and experiments for MSc dissertation: token compression for CMR foundation models
+
 # CMR Token Compression Dissertation
 
 Code and experiments for the MSc dissertation *"Evaluating Visual Token Compression
